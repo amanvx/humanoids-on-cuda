@@ -1,0 +1,57 @@
+[
+  {
+    "iteration": 100,
+    "worlds": 129,
+    "period": 6.3,
+    "start_failure_s": 1.02,
+    "random_starts": 128,
+    "random_survivors": 0,
+    "random_mean_s": 1.0389062500000001,
+    "random_median_s": 1.02,
+    "random_reward_per_step": 0.09527982011648073
+  },
+  {
+    "iteration": 250,
+    "worlds": 129,
+    "period": 6.3,
+    "start_failure_s": 1.58,
+    "random_starts": 128,
+    "random_survivors": 0,
+    "random_mean_s": 1.40203125,
+    "random_median_s": 1.36,
+    "random_reward_per_step": 0.12477824758047179
+  },
+  {
+    "iteration": 500,
+    "worlds": 129,
+    "period": 6.3,
+    "start_failure_s": 3.24,
+    "random_starts": 128,
+    "random_survivors": 0,
+    "random_mean_s": 2.373125,
+    "random_median_s": 2.41,
+    "random_reward_per_step": 0.2109068087452749
+  },
+  {
+    "iteration": 750,
+    "worlds": 129,
+    "period": 6.3,
+    "start_failure_s": 5.38,
+    "random_starts": 128,
+    "random_survivors": 83,
+    "random_mean_s": 5.157499999999999,
+    "random_median_s": 6.3,
+    "random_reward_per_step": 0.47719072042604066
+  },
+  {
+    "iteration": 1100,
+    "worlds": 129,
+    "period": 6.3,
+    "start_failure_s": null,
+    "random_starts": 128,
+    "random_survivors": 126,
+    "random_mean_s": 6.2156249999999975,
+    "random_median_s": 6.3,
+    "random_reward_per_step": 0.6130027248021511
+  }
+]
