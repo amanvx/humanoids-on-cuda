@@ -2,7 +2,11 @@
 
 **One policy, 1,024 simulated Unitree G1 robots, and a 6.3-second dance loop on an RTX 3050 laptop.**
 
-[![Camera pulling back from a dancing Unitree G1 to a grid of 1,024 robots](media/preview.gif)](media/demo.mp4)
+<p align="center">
+  <a href="./media/demo.mp4">
+    <img src="./media/preview.gif" width="800" alt="A dancing Unitree G1 and the full formation of 1,024 simulated robots. Click to watch the 40-second demo.">
+  </a>
+</p>
 
 [**Watch the 40-second demo**](media/demo.mp4) · [Evaluation data](docs/results.json) · [Training and rendering guide](g1/README.md) · [Credits](CREDITS.md)
 
