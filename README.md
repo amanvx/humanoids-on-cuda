@@ -1,5 +1,7 @@
 # Humanoids on CUDA
 
+![README views](https://komarev.com/ghpvc/?username=amanvx-humanoids-on-cuda&label=README+views&color=0078d4&style=flat-square)
+
 **One policy, 1,024 simulated Unitree G1 robots, and a 6.3-second dance loop on an RTX 3050 laptop.**
 
 <p align="center">
